@@ -39,7 +39,6 @@ Keep both speaker terminals isolated from GND. The OV2640 connects to the board 
 
 For the browser page, configure the Wi-Fi credentials locally in the `.ino` file. When connected to the same local network, the device prints its address in Serial Monitor; open `http://<device-address>` in a browser. The page shows camera and key status and can request a rescan.
 
-> **Before publishing:** The sketch currently contains local Wi-Fi credentials in `QuantumKeyboardFastCamera.ino`. Replace or remove those values before committing the source to a public repository. Do not put real passwords in this README or in committed code.
 
 ## How circle detection works
 
